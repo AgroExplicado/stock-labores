@@ -1,5 +1,5 @@
 // Stock y labores · service worker (funciona sin señal)
-const CACHE_NAME = 'stock-labores-v1';
+const CACHE_NAME = 'stock-labores-v2';
 const APP = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png',
   'https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.119.0/dist/umd/supabase.js'];
 const CDN = ['cdn.jsdelivr.net', 'cdnjs.cloudflare.com', 'fonts.googleapis.com', 'fonts.gstatic.com'];
