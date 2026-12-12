@@ -1,0 +1,16 @@
+{
+  "name": "Stock y labores · Agro explicado",
+  "short_name": "Stock y labores",
+  "description": "Stock de insumos, labores, costos y margen por lote. Gratis para productores.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#090E0A",
+  "theme_color": "#1F5C33",
+  "lang": "es-AR",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
