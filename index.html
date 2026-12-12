@@ -1122,7 +1122,7 @@ const A = {
   mon: el => { S.mon = el.dataset.m; pref.set('mon', S.mon); if (S.mon === 'ARS' && !tc()) toast('Cargá el tipo de cambio en Ajustes → Moneda'); if (S.view === 'cargar') { render(); } else render(); },
   tema: el => { const m = el.dataset.m; pref.set('tema', m); if (m === 'auto') delete document.documentElement.dataset.theme; else document.documentElement.dataset.theme = m === 'claro' ? 'light' : 'dark'; render(); },
   authModo: el => { const e = document.querySelector('#fAuth [name=email]'); if (e) authEmail = e.value.trim(); authModo = el.dataset.m; authFallo = false; render(); },
-  verClave: el => { const i = el.parentElement.querySelector('input'); const ver = i.type === 'password'; i.type = ver ? 'text' : 'password'; el.innerHTML = I(ver ? 'eyeoff' : 'eye'); el.setAttribute('aria-label', ver ? 'Ocultar clave' : 'Mostrar clave'); },
+  verClave: el => { const i = el.closest('.pw').querySelector('input'); const ver = i.type === 'password'; i.type = ver ? 'text' : 'password'; el.innerHTML = I(ver ? 'eyeoff' : 'eye'); el.setAttribute('aria-label', ver ? 'Ocultar clave' : 'Mostrar clave'); },
   salir: async () => { if (Q.length && !confirm('Hay cambios sin subir. Si salís se pierden. ¿Salir igual?')) return; await sb.auth.signOut(); await kv.clear(); Q = []; S.user = null; S.ests = []; S.estId = null; D = vacio(); render(); },
   estSheet: () => {
     const ov = document.createElement('div'); ov.className = 'ov';
